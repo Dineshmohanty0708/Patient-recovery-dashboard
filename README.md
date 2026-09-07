@@ -142,16 +142,6 @@ This project demonstrates practical data analytics skills such as:
 
 ---
 
-## 📷 Dashboard Preview
-
-*Add your dashboard screenshot here after uploading image to repository.*
-
-```md
-![Dashboard Preview](dashboard_screenshot.png)
-```
-
----
-
 ## 🚀 Project Outcome
 
 This project highlights how spreadsheet tools can be used to perform **business intelligence and healthcare analytics** without writing code.
